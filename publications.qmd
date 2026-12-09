@@ -10,7 +10,9 @@ page-layout: article
 
 Tolley KA, Tilbury CR, Burger M, **da Silva JM** (in prep). Two new species of Dwarf Chameleons (*Bradypodion*) from Afrotemperate forests in South Africa.
 
-Shaw R, Elliott CP, Mergeay J, Segelbacher G, Blasiak R, Coates DJ, **da Silva JM**, Farquharson KA, Hoban S,  Norström A, Ottewell K, Vilaça ST, Bridgewater P, Fedorca A, Hvilsom C, Jones TH, Kershaw F, Kirkpatrick S, Laikre L, MacDonald AJ, Mastretta-Yanes A, Meek M, Mittan-Moreau C, Russo I-SM, Grueber CE (under review). Business as usual will commit biodiversity to genetic erosion: parallels from climate change for proactive conservation. 
+Geue JC, Sekely J, Aavik T, Böhne A, **da Silva JM**, Ekblom R, Feigs JT, Fischer MC, Helm A, Hvilsom C, Kahilainen A, Kopatz A, Leigh DM, Mergeay J, O'Brien D, Paz-Vinas I, Pereira RJ, Segelbacher G, Stange M, Tschan JN, von Gönner J (under review). Genetic diversity monitoring for nature restoration: Insights for policy and practice from Europe and beyond. EcoEvoRxiv Preprint available, <https://doi.org/10.32942/X2711H>
+
+Shaw R, Elliott CP, Mergeay J, Segelbacher G, Blasiak R, Coates DJ, **da Silva JM**, Farquharson KA, Hoban S,  Norström A, Ottewell K, Vilaça ST, Bridgewater P, Fedorca A, Hvilsom C, Jones TH, Kershaw F, Kirkpatrick S, Laikre L, MacDonald AJ, Mastretta-Yanes A, Meek M, Mittan-Moreau C, Russo I-SM, Grueber CE (under review). Acting within the lag: lessons from climate policy for conserving genetic diversity.  EcoEvoRxiv Preprint available, <https://doi.org/10.32942/X20D3W>
 
 Geue JC†, **da Silva JM**†, Russo, I-R (in press) From Framework to Practice: Operational tools for Identifying Subpopulations and Evolutionary Significant Units to Support Conservation Management. †=co-first authors. Biodiversity Informatics.
 

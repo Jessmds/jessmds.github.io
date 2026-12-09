@@ -5,3 +5,5 @@ _site/
 .Ruserdata
 
 /.quarto/
+
+**/*.quarto_ipynb
